@@ -47,6 +47,7 @@
     "typescript": "^5.8.3"
   },
   "overrides": {
-    "wagmi": "$wagmi"
+    "wagmi": "$wagmi",
+    "ws": "^8.23.0"
   }
 }
